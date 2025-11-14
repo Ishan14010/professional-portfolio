@@ -1,0 +1,347 @@
+/* --- Basic Reset & Utility Classes --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Dark Mode Palette */
+    --primary-color: #00bcd4;     
+    --secondary-color: #495057;   
+    --text-color: #f8f9fa;        
+    --background-color: #060404;  
+    --card-color: #1e1e1e;        
+    --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    --border-color: #333;         
+}
+
+body {
+    font-family: var(--font-family);
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--background-color);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section {
+    padding: 80px 0;
+    text-align: center;
+}
+
+h3 {
+    font-size: 2.2rem;
+    margin-bottom: 40px;
+    color: white; 
+    border-bottom: 2px solid var(--primary-color);
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+/* --- Typing Effect Cursor Styling --- */
+#typing-text::after {
+    content: '|'; 
+    display: inline;
+    animation: blink 0.7s infinite;
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+/* --- Header & Navigation --- */
+header {
+    background: var(--card-color);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5); 
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+nav h1 {
+    font-size: 1.5rem;
+    color: var(--primary-color); 
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--text-color);
+    padding: 0 15px;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--primary-color);
+}
+
+/* --- Hero Section (Graphical Updates) --- */
+.hero {
+    position: relative; 
+    overflow: hidden; 
+    z-index: 1; 
+    background: linear-gradient(135deg, var(--background-color) 0%, #1e1e1e 100%);
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 80vh;
+    padding: 100px 20px;
+}
+
+/* Particles Canvas Positioning */
+#particles-js {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    z-index: -1; 
+}
+
+.hero-content {
+    max-width: 55%;
+    text-align: left;
+    z-index: 2; 
+}
+
+.hero-content p {
+    min-height: 50px; /* Ensure space for typing text */
+}
+
+.hero-image img {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid var(--primary-color);
+    box-shadow: 0 0 30px rgba(0, 188, 212, 0.4); 
+}
+
+.social-links a {
+    color: var(--text-color);
+    font-size: 1.5rem;
+    margin-right: 15px;
+    transition: color 0.3s;
+}
+
+.social-links a:hover {
+    color: var(--primary-color);
+}
+
+/* --- Skills Section (Graphical Skill Bars) --- */
+#skills {
+    background-color: var(--background-color);
+    text-align: left;
+}
+
+.skills-bars-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.skill-bar {
+    margin-bottom: 30px;
+    font-size: 1.1rem;
+    color: white;
+    font-weight: bold;
+}
+
+.skill-bar span {
+    margin-left: 10px;
+}
+
+/* The TRACK for the progress bar */
+.skill-bar .bar-fill {
+    height: 10px;
+    background-color: var(--border-color); 
+    border-radius: 5px;
+    overflow: hidden;
+    margin-top: 5px;
+}
+
+/* The PROGRESS that fills up */
+.bar-progress {
+    height: 100%;
+    width: 0; /* Starts at 0 */
+    background-color: var(--primary-color);
+    border-radius: 5px;
+    /* This transition is key for the animation */
+    transition: width 1.5s ease-out; 
+}
+
+/* --- Projects Section (Project Card Layout) --- */
+.projects-container {
+    display: flex;
+    flex-direction: column; 
+    gap: 50px;
+    padding: 0 20px;
+}
+
+.project-card {
+    display: flex; 
+    background: var(--card-color);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s;
+    text-align: left;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 188, 212, 0.2);
+}
+
+.project-media {
+    flex: 1;
+    min-width: 350px;
+    max-height: 350px;
+    overflow: hidden;
+    border-right: 1px solid var(--border-color); 
+}
+
+.project-media img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s;
+}
+
+.project-card:hover .project-media img {
+    transform: scale(1.05); 
+}
+
+.project-details {
+    flex: 1.5;
+    padding: 30px;
+}
+
+/* Reverse layout for alternating projects */
+.project-card.reverse-layout {
+    flex-direction: row-reverse;
+}
+.project-card.reverse-layout .project-media {
+    border-right: none;
+    border-left: 1px solid var(--border-color);
+}
+
+.tech-list {
+    list-style: none;
+    padding: 0;
+}
+
+.tech-list li {
+    margin-bottom: 8px;
+    color: #ccc;
+}
+
+.tech-list i {
+    color: var(--primary-color);
+    margin-right: 10px;
+    width: 20px;
+    text-align: center;
+}
+
+/* --- Contact Section --- */
+.contact-form-section {
+    background-color: var(--card-color);
+    padding: 60px 0;
+    border-top: 1px solid var(--border-color);
+}
+
+#contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+#contact-form input,
+#contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 20px;
+    background-color: #2c2c2c;
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+#contact-form button {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--primary-color);
+    color: var(--background-color);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.1rem;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+#contact-form button:hover {
+    background-color: #00a0b2;
+}
+
+#contact-status {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--background-color);
+    color: #888;
+    font-size: 0.9rem;
+    border-top: 1px solid var(--border-color);
+}
+
+/* --- Media Queries for Responsiveness --- */
+@media (max-width: 992px) {
+    /* Stack project cards vertically */
+    .project-card,
+    .project-card.reverse-layout {
+        flex-direction: column;
+    }
+    .project-media,
+    .project-card.reverse-layout .project-media {
+        min-width: 100%;
+        border: none;
+        border-bottom: 1px solid var(--border-color);
+    }
+    .hero {
+        flex-direction: column-reverse;
+        padding-top: 80px;
+        min-height: auto;
+    }
+    .hero-content {
+        max-width: 100%;
+        margin-top: 40px;
+    }
+}

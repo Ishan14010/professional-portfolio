@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IshanDev Portfolio - Enhanced Software Developer</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    
+    <header>
+        <nav class="container">
+            <h1>Ishan Sharma</h1>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <canvas id="particles-js"></canvas> 
+            
+            <div class="hero-content">
+                <h2>Hello, I'm Ishan Sharma 👋</h2>
+                <p>I am a <span id="typing-text"></span></p> 
+                <div class="social-links">
+                    <a href="(Your LinkedIn)" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="(Your GitHub)" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="mailto:(Your Email)"><i class="fas fa-envelope"></i></a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="assets/images/profile.jpg" alt="Ishan Sharma Profile" />
+            </div>
+        </section>
+
+        <section id="about" class="section container">
+            <h3>About Me</h3>
+            <p>Detail-oriented Software Developer with an Associate Diploma in Computer Programming from Georgian College (2025). I thrive on designing, developing, and deploying modern, responsive applications. My passion lies in full-stack development, database optimization, and building innovative, reliable solutions.</p>
+        </section>
+
+        <section id="skills" class="section container">
+            <h3>Technical Expertise</h3>
+            <div class="skills-bars-container">
+                <div class="skill-bar" data-skill="Python" data-level="90">
+                    <i class="fab fa-python skill-icon"></i> <span>Python</span>
+                    <div class="bar-fill">
+                        <div class="bar-progress"></div> </div>
+                </div>
+                <div class="skill-bar" data-skill="C#" data-level="85">
+                    <i class="fas fa-code skill-icon"></i> <span>C# / .NET</span>
+                    <div class="bar-fill">
+                        <div class="bar-progress"></div> </div>
+                </div>
+                <div class="skill-bar" data-skill="JavaScript" data-level="90">
+                    <i class="fab fa-js-square skill-icon"></i> <span>JavaScript/Frontend</span>
+                    <div class="bar-fill">
+                        <div class="bar-progress"></div> </div>
+                </div>
+                <div class="skill-bar" data-skill="SQL" data-level="95">
+                    <i class="fas fa-database skill-icon"></i> <span>SQL/Database Optimization</span>
+                    <div class="bar-fill">
+                        <div class="bar-progress"></div> </div>
+                </div>
+                <div class="skill-bar" data-skill="RESTful APIs" data-level="80">
+                    <i class="fas fa-server skill-icon"></i> <span>RESTful APIs</span>
+                    <div class="bar-fill">
+                        <div class="bar-progress"></div> </div>
+                </div>
+                <div class="skill-bar" data-skill="Git/GitHub" data-level="90">
+                    <i class="fab fa-github skill-icon"></i> <span>Git/GitHub</span>
+                    <div class="bar-fill">
+                        <div class="bar-progress"></div> </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="section container">
+            <h3>Featured Projects</h3>
+            <div class="projects-container">
+                <div class="project-card">
+                    <div class="project-media">
+                        <img src="assets/images/chacha_banking_screenshot.png.jpg" alt="Chacha Banking System Screenshot">
+                    </div>
+                    <div class="project-details">
+                        <h4>Chacha Banking System (Web Application)</h4>
+                        <p>Developed a full-stack banking web app enabling secure user registration, account management, and transaction tracking.</p>
+                        <ul class="tech-list">
+                            <li><i class="fab fa-python"></i> Python, SQL, REST APIs</li>
+                            <li><i class="fab fa-html5"></i> HTML, CSS, JavaScript Frontend</li>
+                        </ul>
+                        <a href="#" class="btn-project">View Demo</a>
+                        <a href="#" class="btn-project secondary">GitHub Repo</a>
+                    </div>
+                </div>
+                
+                <div class="project-card reverse-layout">
+                    <div class="project-media">
+                        <img src="assets/images/autotask_api_logo.jpg" alt="AutoTask API Screenshot">
+                    </div>
+                    <div class="project-details">
+                        <h4>AutoTask API (Python RESTful API)</h4>
+                        <p>Developed a dedicated **RESTful API in Python (Flask/FastAPI)** for tracking vehicle maintenance tasks.</p>
+                        <ul class="tech-list">
+                            <li><i class="fab fa-python"></i> Python (Flask/FastAPI)</li>
+                            <li><i class="fas fa-database"></i> SQL/MySQL Integration</li>
+                        </ul>
+                        <a href="#" class="btn-project">API Documentation</a>
+                        <a href="#" class="btn-project secondary">GitHub Repo</a>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+
+        <section id="contact" class="section container contact-form-section">
+            <h3>Get In Touch</h3>
+            <form id="contact-form">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+                <p id="contact-status"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Ishan Sharma. All rights reserved. | Built with HTML, CSS, and JavaScript.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
